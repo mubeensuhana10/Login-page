@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1 class="title">Create account</h1>
+        <form id="signupForm" novalidate>
+          <div class="field">
+            <label for="su_email">Email</label>
+            <input id="su_email" name="email" type="email" placeholder="you@example.com" required>
+            <small class="error" id="su_emailError" aria-live="polite"></small>
+          </div>
+
+          <div class="field">
+            <label for="su_password">Password</label>
+            <input id="su_password" name="password" type="password" placeholder="Minimum 8 characters" required minlength="8">
+            <small class="error" id="su_passwordError" aria-live="polite"></small>
+          </div>
+
+          <div class="field">
+            <label for="su_confirm">Confirm Password</label>
+            <input id="su_confirm" name="confirm" type="password" placeholder="Re-type password" required>
+            <small class="error" id="su_confirmError" aria-live="polite"></small>
+          </div>
+
+          <button class="btn primary" type="submit">Sign up</button>
+
+          <p class="muted">Already have an account? <a class="link" href="Login.html">Log in</a></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
